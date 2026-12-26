@@ -1,12 +1,5 @@
 [
   {
-    "time_utc": "2026-10-26T05:48:50+00:00",
-    "time_ist": "2026-10-26 11:18:50",
-    "trigger": "schedule",
-    "run_id": "40276248370",
-    "run_url": "https://github.com/Anikethkunder/schedule-monitor/actions/runs/40276248370"
-  },
-  {
     "time_utc": "2026-10-26T12:23:13+00:00",
     "time_ist": "2026-10-26 17:53:13",
     "trigger": "schedule",
@@ -1398,5 +1391,12 @@
     "trigger": "schedule",
     "run_id": "51965382827",
     "run_url": "https://github.com/Anikethkunder/schedule-monitor/actions/runs/51965382827"
+  },
+  {
+    "time_utc": "2026-12-26T19:34:01+00:00",
+    "time_ist": "2026-12-27 01:04:01",
+    "trigger": "schedule",
+    "run_id": "51997796457",
+    "run_url": "https://github.com/Anikethkunder/schedule-monitor/actions/runs/51997796457"
   }
 ]
